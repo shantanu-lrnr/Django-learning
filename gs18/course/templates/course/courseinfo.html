@@ -1,0 +1,19 @@
+{% extends "core/base.html" %}
+{% load static %}
+
+{% block corecss %}
+{{block.super}}
+<link rel="stylesheet" href="{% static "course/css/course.css" %}">
+{% endblock corecss %}
+
+
+{% block title %}Django{% endblock %}
+
+{% block image %}
+{{block.super}}
+<img src="{% static "course/images/space2.jpg" %}" alt="elon musk" height='300'>
+{% endblock image %}
+
+{% block content %}
+<h2>I am Django page</h2>
+{% endblock %}

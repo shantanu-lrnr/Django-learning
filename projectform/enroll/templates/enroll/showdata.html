@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>showdata</title>
+</head>
+<body>
+    {% for dt in data %}
+        {{dt.name}} <br>
+        <img src="{{dt.profile_picture.url}}" alt="{{dt.name}}" height="200" width="200" style="object-fit: cover;"> <br>
+    {% endfor %}
+</body>
+</html>

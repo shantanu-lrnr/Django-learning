@@ -1,0 +1,11 @@
+<nav>
+    <ul>
+        <li><a href="/">Home</a></li>
+
+        <li><a href="{% url "aboutus" %}">About</a></li>
+
+        {% url "course" as abc %}
+       <li><a href="{{abc}}">Django</a></li>
+       {% comment %} <li><a href="{% url 'course' %}">Django</a></li> {% endcomment %}
+    </ul>
+</nav>

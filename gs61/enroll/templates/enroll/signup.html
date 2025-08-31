@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post" novalidate>
+        {% csrf_token %}
+        {% for field in form %}
+            {{field.label_tag}} {{field}} {{field.errors|striptags}}<br><br>
+            {% comment %} {{field.label_tag}} {{field}} {{field.help_text}}<br><br> {% endcomment %}
+        {% endfor %}
+        <button>Submit</button> 
+    </form>
+
+    
+    {% comment %} <form action="" method="post" novalidate>
+        {% csrf_token %}
+            {{form.as_p}}
+        <button>Submit</button>
+    </form> {% endcomment %}
+</body>
+</html>

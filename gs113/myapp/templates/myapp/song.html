@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Song all data</h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Post Name</th>
+                <th>Post Duration</th>
+                <th>Published Writer</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt in data1 %}
+                <tr>
+                    <td>{{dt.song_name}}</td>
+                    <td>{{dt.song_duration}}</td>
+                    <td>{{dt.written_by}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <h3>Song filtered by song duration</h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Post Name</th>
+                <th>Post Duration</th>
+                <th>Published Writer</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt2 in data2 %}
+                <tr>
+                    <td>{{dt2.song_name}}</td>
+                    <td>{{dt2.song_duration}}</td>
+                    <td>{{dt2.written_by}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3>Song filtered by User Username</h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Post Name</th>
+                <th>Post Duration</th>
+                <th>Published Writer</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt3 in data3 %}
+                <tr>
+                    <td>{{dt3.song_name}}</td>
+                    <td>{{dt3.song_duration}}</td>
+                    <td>{{dt3.written_by}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+</body>
+</html>

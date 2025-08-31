@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}{% endblock title %}
+    </title>
+    {% block css %}<link rel="stylesheet" href="{% static "blogging/style.css" %}">{% endblock css %}
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="box box1">Mini Blog</div>
+            <div class="box box2"><a href="{% url "home" %}"><button>Home</button></a></div>
+            <div class="box box3"><a href="{% url "about" %}"><button>About</button></a></div>
+            <div class="box box4"><a href="{% url "contact" %}"><button>Contact</button></a></div>
+            {% block change %}
+            <div class="box box5"><a href="{% url "signup" %}"><button>Signup</button></a></div>
+            <div class="box box6"><a href="{% url "login" %}"><button>Login</button></a></div>
+            {% endblock change %}
+
+            
+            {% comment %} {% block change-sign %}<div class="box box5"><a href="{% url "signup" %}"><button>Signup</button></a></div>{% endblock change-sign %} {% endcomment %}
+            {% comment %} {% block change-login %}<div class="box box6"><a href="{% url "login" %}"><button>Login</button></a></div>{% endblock change-login %} {% endcomment %}
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock content %}
+    </main>
+</body>
+</html>

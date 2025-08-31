@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <style>
+        .success{
+
+            color:green;
+        }
+
+        span{
+            color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <form action="" method="post" novalidate>
+        {% csrf_token %}
+        {% if form.non_field_errors %}
+            {% for error in form.non_field_errors %}
+                <p class="error">{{error}}</p>
+            {% endfor %}
+        {% endif %} 
+        
+        {% for field in form %}
+            {{field.label_tag}} {{field}} <span>{{field.errors|striptags}}</span><br><br>
+            {% comment %} {{field.label_tag}} {{field}} <span>{{field.help_text}}</span><br><br> {% endcomment %}
+        {% endfor %}
+
+        {% comment %} <button>Sign up</button>  {% endcomment %}
+        <input type="submit" value="Sign up">
+        {% comment %} <a href="{% url "login" %}"><button type="button">Log in</button></a> {% endcomment %}
+        <a href="{% url "login" %}"><input type="button" value="Log in"></a>
+    </form>
+    {% if messages %}
+        {% for message in messages %}
+        <p {% if message.tags %} class="{{message.tags}}" {% endif %}>{{message}}</p>
+        {% endfor %}
+    {% endif %}
+
+    
+
+</body>
+</html>

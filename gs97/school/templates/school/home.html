@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Student Information</h3>
+    {{dt}}
+    <table border = '1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>ROLL</th>
+                <th>CITY</th>
+                <th>MARKS</th>
+                <th>PASS DATE</th>
+            </tr>
+        </thead>
+        <tbody>
+                <tr>
+                    <td>{{dt.id}}</td>
+                    <td>{{dt.name}}</td>
+                    <td>{{dt.roll}}</td>
+                    <td>{{dt.city}}</td>
+                    <td>{{dt.marks}}</td>
+                    <td>{{dt.pass_date}}</td> 
+                </tr>
+        </tbody>
+    </table>
+</html>

@@ -1,0 +1,22 @@
+{% extends "blogging/base.html" %}
+{% load static %}
+
+{% block css %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static "blogging/about.css" %}">
+{% endblock css %}
+
+{% block title %}
+    About
+{% endblock title %}
+
+
+{% block content %}
+    <div class="container2">
+        <div class="box21">About Page</div>
+        <div class="desc"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia quod quas dignissimos nemo doloremque. Debitis quos, deleniti totam modi ipsa quis earum? Voluptatum pariatur veritatis sapiente, magnam eum soluta? Voluptatum.</p></div>
+        <div class="desc">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, architecto. Asperiores cupiditate labore porro aliquam. Quod ipsa earum odio quos illo dolor perferendis tenetur expedita corrupti iusto placeat alias, adipisci mollitia delectus. Quis tenetur maiores quia velit voluptates suscipit consequuntur quidem! Cumque, quos earum. Corporis quos, beatae, necessitatibus molestiae, iste voluptates eum distinctio neque nobis ratione nam. Dignissimos ut, soluta quis veniam consequatur reprehenderit sunt laborum explicabo quidem debitis sequi iusto quas quaerat, deserunt molestiae dolorum labore neque. Nam, sunt dolores doloribus itaque repudiandae veniam aperiam. Eaque, aliquam qui. Placeat illo aliquam harum dolorum, repudiandae sapiente iusto rerum culpa hic.</p>
+        </div>
+    </div>
+{% endblock content %}

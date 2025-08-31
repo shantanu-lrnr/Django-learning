@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {{students}}
+    <h1>Student Information</h1>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>ROLL</th>
+                <th>CITY</th>
+                <th>MARKS</th>
+                <th>PASSING DATE</th>
+                <th>ADMISSION DATE TIME</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for student in student_data %}
+                <tr>
+                    <td>{{student.id}}</td>
+                    <td>{{student.name}}</td>
+                    <td>{{student.roll}}</td>
+                    <td>{{student.city}}</td>
+                    <td>{{student.marks}}</td>
+                    <td>{{student.passdate}}</td>
+                    <td>{{student.admdatetime}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% comment %} simple version.................
+
+    <h3>Average data {{average}}</h3>
+    <h3>Average {{average.marks__avg}}</h3><hr>
+
+    <h3>Sum data {{total}}</h3>
+    <h3>Sum {{total.marks__sum}}</h3><hr>
+
+    <h3>Minimum data {{minimum}}</h3>
+    <h3>Minimum {{minimum.marks__min}}</h3><hr>
+
+    <h3>Maximum data {{maximum}}</h3>
+    <h3>Maximum {{maximum.marks__max}}</h3><hr>
+
+    <h3>Count data {{totalcount}}</h3>
+    <h3>Count {{totalcount.marks__count}}</h3><hr>  {% endcomment %}
+
+    {% comment %} by using name............
+
+    <h3>Average data {{average}}</h3>
+    <h3>Average {{average.avg}}</h3><hr>
+
+    <h3>Sum data {{total}}</h3>
+    <h3>Sum {{total.sum}}</h3><hr>
+
+    <h3>Minimum data {{minimum}}</h3>
+    <h3>Minimum {{minimum.min}}</h3><hr>
+
+    <h3>Maximum data {{maximum}}</h3>
+    <h3>Maximum {{maximum.max}}</h3><hr>
+
+    <h3>Count data {{totalcount}}</h3>
+    <h3>Count {{totalcount.count}}</h3><hr>  {% endcomment %}
+
+
+    by using whole data
+
+    <h3>whole  data {{whole}}</h3><hr>
+    
+    <h3>Average {{whole.avg}}</h3>
+
+
+    <h3>Sum {{whole.sum}}</h3>
+
+
+    <h3>Minimum {{whole.min}}</h3>
+
+    <h3>Maximum {{whole.max}}</h3>
+
+    <h3>Count {{whole.count}}</h3>
+</body>
+</html>

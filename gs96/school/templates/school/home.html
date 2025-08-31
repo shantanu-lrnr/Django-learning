@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        {% comment %} table,th,td,tr{
+            border:1px solid black;
+        } {% endcomment %}
+    </style>
+</head>
+<body>
+    <h3>Student Information</h3>
+    {{data}}
+    <table border = '1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>ROLL</th>
+                <th>CITY</th>
+                <th>MARKS</th>
+                <th>PASS DATE</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for dt in data %}
+                <tr>
+                    <td>{{dt.id}}</td>
+                    <td>{{dt.name}}</td>
+                    <td>{{dt.roll}}</td>
+                    <td>{{dt.city}}</td>
+                    <td>{{dt.marks}}</td>
+                    <td>{{dt.pass_date}}</td> 
+                    
+                    {% comment %} <td>{{dt.0}}</td>
+                    <td>{{dt.1}}</td>
+                    <td>{{dt.2}}</td>
+                    <td>{{dt.3}}</td>
+                    <td>{{dt.4}}</td>
+                    <td>{{dt.5}}</td> {% endcomment %}
+
+                    {% comment %} <td>{{dt}}</td>  {% endcomment %}
+
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+
+
+
+
+    {% comment %} {% for dt in data %}
+        {{dt.id}}
+        {{dt.name}}
+        {{dt.roll}}
+        {{dt.city}}
+        {{dt.marks}}
+        {{dt.pass_date}}
+        <br>
+    {% endfor %} {% endcomment %}
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>ExamCenter data-Original</h1>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>CENTERNAME</th>
+                <th>CITY</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for center in centers %}
+                <tr>
+                    <td>{{center.id}}</td>
+                    <td>{{center.cname}}</td>
+                    <td>{{center.city}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h1>MyExamCenter data-Proxy</h1>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>CENTERNAME</th>
+                <th>CITY</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for mycenter in mycenters %}
+                <tr>
+                    <td>{{mycenter.id}}</td>
+                    <td>{{mycenter.cname}}</td>
+                    <td>{{mycenter.city}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

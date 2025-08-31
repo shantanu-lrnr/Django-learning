@@ -1,0 +1,19 @@
+from django.shortcuts import render
+from .models import Student
+from django.views.generic.detail import DetailView
+
+# Create your views here.
+
+class StudentDetailView(DetailView):
+    model = Student
+    template_name = 'school/student.html'
+    context_object_name = 'stu'
+    # pk_url_kwarg = 'id'
+    # pk_url_kwarg = 'geek' 
+
+    # def get_template_names(self) -> list[str]:
+    #     template = super().get_template_names()
+    #     print(template)
+    #     return template
+
+

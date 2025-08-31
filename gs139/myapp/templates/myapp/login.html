@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        {% comment %} .myclass{
+            color:red;
+            background-color:yellow;
+        }
+
+        label{
+            color:orange;
+        } {% endcomment %}
+    </style>
+</head>
+<body>
+    {% comment %} <form action="" method="post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button>Login</button>
+    </form> {% endcomment %}
+
+    <h1>Login Page</h1>
+    <form action="" method="post" novalidate>
+        {% csrf_token %}
+        {% if form.non_field_errors %}
+            {% for error in form.non_field_errors %}
+                <p>{{error}}</p>
+            {% endfor %}
+        {% endif %}
+        
+        {% for fm in form %}
+            <div>
+                {{fm.label_tag}}{{fm}}<small>{{fm.errors|striptags}}</small>
+            </div>
+            {% endfor %}
+            <button>Login</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User</title>
+</head>
+<body>
+    <h3>Page all data</h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Page Name</th>
+                <th>Page Category</th>
+                <th>Published Date</th>
+                <th>Created By</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt in data1 %}
+                <tr>
+                    <td>{{dt.page_name}}</td>
+                    <td>{{dt.page_cat}}</td>
+                    <td>{{dt.page_publish_date}}</td>
+                    <td>{{dt.user}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3>Page filter by page category </h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Page Name</th>
+                <th>Page Category</th>
+                <th>Published Date</th>
+                <th>Created By</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt2 in data2 %}
+                <tr>
+                    <td>{{dt2.page_name}}</td>
+                    <td>{{dt2.page_cat}}</td>
+                    <td>{{dt2.page_publish_date}}</td>
+                    <td>{{dt2.user}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+    <h3>Page filter by user email</h3>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>Page Name</th>
+                <th>Page Category</th>
+                <th>Published Date</th>
+                <th>Created By</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dt3 in data3 %}
+                <tr>
+                    <td>{{dt3.page_name}}</td>
+                    <td>{{dt3.page_cat}}</td>
+                    <td>{{dt3.page_publish_date}}</td>
+                    <td>{{dt3.user}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</body>
+</html>

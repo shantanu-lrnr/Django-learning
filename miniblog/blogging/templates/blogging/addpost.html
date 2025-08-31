@@ -1,0 +1,39 @@
+{% extends "blogging/base.html" %}
+{% load static %}
+
+{% block title %}
+    Add Post
+{% endblock title %}
+
+{% block change %}
+    <div class="box box5"><a href="{% url "dashboard" %}"><button>Dashboard</button></a></div>
+    <div class="box box6"><a href="{% url "logout" %}"><button>Logout</button></a></div>
+{% endblock change %}
+
+
+{% block css %}
+    {{ block.super }}
+    <link rel="stylesheet" href="{% static "blogging/addpost.css" %}">
+{% endblock css %}
+
+
+{% block content %}
+    <div class="container7">
+        <div class="addpost">
+            <p>Dashboard/Add Post</p>
+        </div>
+        <div>
+            <form action="" method="post" novalidate enctype="multipart/form-data">
+                {% csrf_token %}
+                {% for field in form %}
+                    {{field.label_tag}} <br> {{field}} {{field.errors|striptags}} <br>
+                {% endfor %}
+                
+                <input type="submit" class="add" value="Add">
+                <a href="{% url "dashboard" %}"><input type="button" class="cancel" value='Cancel'></a>
+            </form>
+        </div>
+    </div>
+{% endblock content %}
+
+

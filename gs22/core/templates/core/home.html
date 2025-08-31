@@ -1,0 +1,12 @@
+{% extends "core/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h2>I am Home page {{d}}</h2>
+
+{% include "core/topcourse.html" with p="Physics" only %}
+{% include "core/topcourse.html" with p="rocket" only %}
+{% include "core/topcourse.html" with p="pycharm" only %}
+{% include "core/navbar.html" %}
+{% endblock %}

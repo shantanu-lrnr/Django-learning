@@ -1,0 +1,30 @@
+{% extends "blogging/base.html" %}
+{% load static %}
+
+{% block css %}
+    {{ block.super }}
+    <link rel="stylesheet" href="{% static "blogging/login.css" %}">
+{% endblock css %}
+
+
+
+
+{% block title %}
+    Login
+{% endblock title %}
+
+{% block content %}
+    <div class="container5">
+        <div class="login"><p>Login Page</p></div>
+
+        <form action="" method="post" novalidate>
+            {% csrf_token %}
+            {% for field in form %}
+                {{field.label_tag}} <br> {{field}}{{field.errors|striptags}} <br>
+            {% endfor %}
+            <input type="submit" class="send" value='Log in'>
+        </form>
+
+    </div>
+{% endblock content %}
+

@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+}
+
+header{
+    background-color: rgb(67, 66, 66);
+}
+
+body{
+    /* background-color: rgb(122, 118, 118); */
+    background-color: rgb(77, 76, 76);
+    /* background-color: rgb(177, 196, 214); */
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.box1{
+    color: white;
+    margin-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-size: 18px;
+}
+
+.box{
+    margin-right: 15px;
+}
+
+button{
+    background-color: transparent;
+    border: 0px;
+    color: rgb(208, 206, 206);
+}
+button:hover{
+    color: white;
+    cursor: pointer;
+
+}
+
+
+.container2{
+    margin-left: 150px;
+    margin-top: 50px ;
+    /* border: 2px red solid; */
+    margin-right: 300px;
+}
+
+.box21{
+    color: white;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 30px;
+}
+
+
+.box22{
+    /* background-color:rgb(110, 121, 132) ; */
+    /* background-color: rgb(73, 71, 71); */
+    background-color: rgb(95, 94, 94);
+    margin-bottom: 20px;
+ 
+}
+
+.title{
+    /* padding-top: 50px; */
+    padding: 50px 5px 10px 5px ;
+    color: rgb(213, 183, 189);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.desc{
+    padding: 0px 5px 50px 5px;
+    color: aliceblue;
+}
+
+
+

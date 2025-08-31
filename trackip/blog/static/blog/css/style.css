@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(75,74,74);
+    color: antiquewhite;
+
+}
+
+
+.jumbo-color{
+    background-color: rgb(83, 81, 81);
+    
+}
+
+.form-control,.form-control:focus {
+    background-color: rgb(177,168,168);
+}
+
+/* form { */
+    /* color: rgb(177,168,168); */
+    /* color: red; */
+    /* font-size: 20px; */
+/* } */
+
+.title{
+    font-weight: bold;
+}
+/* .margin{
+    margin-top: 20px;
+    margin-bottom: 5px;
+} */
+
+

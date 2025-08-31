@@ -1,0 +1,63 @@
+/* .field{
+    display: inline-block;
+} */
+
+
+.container3{
+    margin-left: 150px;
+    margin-top: 50px ;
+    /* border: 2px red solid; */
+    /* margin-right: 600px; */
+}
+
+
+
+.parent{
+    display: flex;
+}
+
+.name > input,.email>input{
+    border-radius: 5px;
+    width: 350px;
+    height: 25px; 
+    margin-bottom: 10px;
+    
+}
+
+.address>input{
+    border-radius: 5px;
+    height: 25px;
+    width: 710px;
+    margin-bottom: 10px;
+}
+
+.password >input{
+
+    border-radius: 5px;
+    height: 60px;
+    width: 710px;
+    margin-bottom: 10px;
+
+}
+
+label{
+    color: rgb(203, 197, 197);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.contact{
+    color: white;
+    margin-bottom: 10px;
+    font-size: 25px;
+    font-weight:bolder ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.send{
+   background-color: blue;
+   height: 30px;
+   width: 45px;
+   color: white;
+}
+

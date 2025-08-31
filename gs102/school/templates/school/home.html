@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>Student data</h1>
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>FEES</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for student in students %}
+                <tr>
+                    <td>{{student.id}}</td>
+                    <td>{{student.name}}</td>
+                    <td>{{student.age}}</td>
+                    <td>{{student.fees}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+    <h1>Teacher data</h1>
+
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>DATE</th>
+                <th>SALARY</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for teacher in teachers %}
+                <tr>
+                    <td>{{teacher.id}}</td>
+                    <td>{{teacher.name}}</td>
+                    <td>{{teacher.age}}</td>
+                    <td>{{teacher.date}}</td>
+                    <td>{{teacher.salary}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h1>Contractor data</h1>
+
+    <table border='1'>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>DATE</th>
+                <th>PAYMENT</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for contractor in contractors %}
+                <tr>
+                    <td>{{contractor.id}}</td>
+                    <td>{{contractor.name}}</td>
+                    <td>{{contractor.age}}</td>
+                    <td>{{contractor.date}}</td>
+                    <td>{{contractor.payment}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

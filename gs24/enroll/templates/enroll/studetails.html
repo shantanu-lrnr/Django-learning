@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th,td{
+            border: 1px black solid;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student details</h1>
+    <h3>{{stu}}</h3>
+    {% if stu %}
+        <h1>Show data</h1>
+        <table>
+          </thead>
+            <tr>
+                <th>ID</th>
+                <th>STUDENT_ID</th>
+                <th>NAME</th>
+                <th>EMAIL</th>
+                <th>PASSWORD</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for st in stu  %}
+            <tr>
+                <td>{{st.id}}</td>
+                <td>{{st.stuid}}</td>
+                <td>{{st.stuname}}</td>
+                <td>{{st.stuemail}}</td>
+                <td>{{st.stupass}}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+
+        </table>   
+        
+    {% else %}
+        <h3>No data</h3>
+    {% endif %}
+</body>
+</html>

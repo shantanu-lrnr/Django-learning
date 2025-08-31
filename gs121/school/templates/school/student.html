@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% comment %} {{student_list}} <br>
+    {{object_list}} {% endcomment %}
+    
+    {% comment %} {% for student in student_list %} {% endcomment %}
+    {% comment %} {% for student in object_list %} {% endcomment %}
+    {% for student in students %}
+        {{student.id}}
+        {{student.name}}
+        {{student.roll}}
+        {{student.course}} <br>
+    {% endfor %}
+    <hr>
+    {% for fresher in freshers %}
+        {{fresher.id}}
+        {{fresher.name}}
+        {{fresher.roll}}
+        {{fresher.course}} <br>
+    {% endfor %}
+    
+</body> 
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is profile page</h1>
+    <a href="{% url "password_change" %}"> password_change</a>
+    {{request.user}}
+
+    <form action="{% url "logout" %}" method="post">
+        {% csrf_token %}
+        <button>Logout</button>
+    </form>
+</body>
+</html>
